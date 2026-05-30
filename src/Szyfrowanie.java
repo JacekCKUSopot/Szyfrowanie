@@ -4,7 +4,7 @@ import java.util.Scanner;
  * Program szyfrujący metodą Gaderypoluki
  */
 
-public class Main {
+public class Szyfrowanie {
     /**
      * Główna metoda
      * @param args - nie używane
