@@ -1,0 +1,2 @@
+# Szyfrowanie
+Szyfrowanie metodą GADERYPOLUKI
